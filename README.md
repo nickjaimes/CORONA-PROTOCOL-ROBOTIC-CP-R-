@@ -447,3 +447,11 @@ Always maintain human oversight for critical medical decisions.
 </div><div align="center">
   <sub>Built with ❤️ in Saitama, Japan | Serving humanity globally</sub>
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. WHITEPAPER: CORONA PROTOCOL ROBOTIC (CP-R)`
+2. `2. TECHNICAL IMPLEMENTATION`
+3. `3. COMPLETE PACKAGE CHECKLIST: CORONA PROTOCOL ROBOTIC`
