@@ -1,3 +1,15 @@
+## 🏠 NOW IN THE QUENNE FLEET — № 137
+
+This work now has a web door anyone can open — free, no sign-up, in English and Japanese:
+
+**▶ Open the web edition: https://nickjaimes.github.io/SG-IPAD-FLEET/corona-protocol-robotic-cp-r/**
+
+Part of the Corona family, № 133–141, released December 19, 2026.
+A theoretical design study / research proposal — read it as it stands.
+
+— Nick Santiago, Founder, QUENNE Initiative
+
+---
 # CORONA-PROTOCOL-ROBOTIC-CP-R-
 
 CORONA Protocol Robotic (CP-R)
